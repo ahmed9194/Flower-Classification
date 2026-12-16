@@ -1,0 +1,639 @@
+{
+    "pink primrose": {
+        "precision": 0.8313253012048193,
+        "recall": 0.8734177215189873,
+        "f1-score": 0.8518518518518519,
+        "support": 79.0
+    },
+    "hard-leaved pocket orchid": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+    },
+    "canterbury bells": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 6.0
+    },
+    "sweet pea": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 6.0
+    },
+    "wild geranium": {
+        "precision": 0.8447488584474886,
+        "recall": 0.9024390243902439,
+        "f1-score": 0.8726415094339622,
+        "support": 205.0
+    },
+    "tiger lily": {
+        "precision": 0.6451612903225806,
+        "recall": 0.8,
+        "f1-score": 0.7142857142857143,
+        "support": 25.0
+    },
+    "moon orchid": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+    },
+    "bird of paradise": {
+        "precision": 0.90625,
+        "recall": 0.9354838709677419,
+        "f1-score": 0.9206349206349206,
+        "support": 31.0
+    },
+    "monkshood": {
+        "precision": 0.7692307692307693,
+        "recall": 0.8,
+        "f1-score": 0.7843137254901961,
+        "support": 25.0
+    },
+    "globe thistle": {
+        "precision": 0.8846153846153846,
+        "recall": 0.9583333333333334,
+        "f1-score": 0.92,
+        "support": 24.0
+    },
+    "snapdragon": {
+        "precision": 0.8571428571428571,
+        "recall": 0.75,
+        "f1-score": 0.8,
+        "support": 40.0
+    },
+    "colt's foot": {
+        "precision": 0.8461538461538461,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.8461538461538461,
+        "support": 13.0
+    },
+    "king protea": {
+        "precision": 0.8275862068965517,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8571428571428571,
+        "support": 27.0
+    },
+    "spear thistle": {
+        "precision": 0.8313253012048193,
+        "recall": 0.8961038961038961,
+        "f1-score": 0.8625,
+        "support": 77.0
+    },
+    "yellow iris": {
+        "precision": 0.8591549295774648,
+        "recall": 0.9242424242424242,
+        "f1-score": 0.8905109489051095,
+        "support": 66.0
+    },
+    "globe-flower": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1-score": 0.6,
+        "support": 6.0
+    },
+    "purple coneflower": {
+        "precision": 0.75,
+        "recall": 0.9375,
+        "f1-score": 0.8333333333333334,
+        "support": 16.0
+    },
+    "peruvian lily": {
+        "precision": 0.7333333333333333,
+        "recall": 0.7857142857142857,
+        "f1-score": 0.7586206896551724,
+        "support": 14.0
+    },
+    "balloon flower": {
+        "precision": 0.7619047619047619,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.6808510638297872,
+        "support": 26.0
+    },
+    "giant white arum lily": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+    },
+    "fire lily": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+    },
+    "pincushion flower": {
+        "precision": 0.7692307692307693,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7407407407407407,
+        "support": 28.0
+    },
+    "fritillary": {
+        "precision": 0.8,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8275862068965517,
+        "support": 14.0
+    },
+    "red ginger": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+    },
+    "grape hyacinth": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9166666666666666,
+        "support": 24.0
+    },
+    "corn poppy": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 24.0
+    },
+    "prince of wales feathers": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+    },
+    "stemless gentian": {
+        "precision": 0.875,
+        "recall": 0.7,
+        "f1-score": 0.7777777777777778,
+        "support": 10.0
+    },
+    "artichoke": {
+        "precision": 0.8108108108108109,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.8450704225352113,
+        "support": 34.0
+    },
+    "sweet william": {
+        "precision": 0.71875,
+        "recall": 0.71875,
+        "f1-score": 0.71875,
+        "support": 32.0
+    },
+    "carnation": {
+        "precision": 0.782608695652174,
+        "recall": 0.5806451612903226,
+        "f1-score": 0.6666666666666666,
+        "support": 31.0
+    },
+    "garden phlox": {
+        "precision": 0.5714285714285714,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.5714285714285714,
+        "support": 7.0
+    },
+    "love in the mist": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.8333333333333334,
+        "support": 7.0
+    },
+    "cosmos": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 6.0
+    },
+    "alpine sea holly": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+    },
+    "ruby-lipped cattleya": {
+        "precision": 1.0,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.8421052631578947,
+        "support": 11.0
+    },
+    "cape flower": {
+        "precision": 0.7727272727272727,
+        "recall": 1.0,
+        "f1-score": 0.8717948717948718,
+        "support": 17.0
+    },
+    "great masterwort": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8.0
+    },
+    "siam tulip": {
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1-score": 0.2,
+        "support": 5.0
+    },
+    "lenten rose": {
+        "precision": 0.7777777777777778,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.717948717948718,
+        "support": 21.0
+    },
+    "barberton daisy": {
+        "precision": 0.8095238095238095,
+        "recall": 0.9444444444444444,
+        "f1-score": 0.8717948717948718,
+        "support": 18.0
+    },
+    "daffodil": {
+        "precision": 0.7777777777777778,
+        "recall": 0.75,
+        "f1-score": 0.7636363636363637,
+        "support": 28.0
+    },
+    "sword lily": {
+        "precision": 0.6428571428571429,
+        "recall": 0.5,
+        "f1-score": 0.5625,
+        "support": 18.0
+    },
+    "poinsettia": {
+        "precision": 0.8,
+        "recall": 0.75,
+        "f1-score": 0.7741935483870968,
+        "support": 32.0
+    },
+    "bolero deep blue": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1-score": 0.6666666666666666,
+        "support": 5.0
+    },
+    "wallflower": {
+        "precision": 0.7166666666666667,
+        "recall": 0.86,
+        "f1-score": 0.7818181818181819,
+        "support": 50.0
+    },
+    "marigold": {
+        "precision": 0.9032258064516129,
+        "recall": 0.7567567567567568,
+        "f1-score": 0.8235294117647058,
+        "support": 37.0
+    },
+    "buttercup": {
+        "precision": 0.8076923076923077,
+        "recall": 0.8289473684210527,
+        "f1-score": 0.8181818181818182,
+        "support": 76.0
+    },
+    "daisy": {
+        "precision": 0.8455882352941176,
+        "recall": 0.9349593495934959,
+        "f1-score": 0.888030888030888,
+        "support": 123.0
+    },
+    "common dandelion": {
+        "precision": 0.8982035928143712,
+        "recall": 0.9146341463414634,
+        "f1-score": 0.9063444108761329,
+        "support": 164.0
+    },
+    "petunia": {
+        "precision": 0.6956521739130435,
+        "recall": 0.8275862068965517,
+        "f1-score": 0.7559055118110236,
+        "support": 58.0
+    },
+    "wild pansy": {
+        "precision": 0.7058823529411765,
+        "recall": 0.8,
+        "f1-score": 0.75,
+        "support": 30.0
+    },
+    "primula": {
+        "precision": 0.7894736842105263,
+        "recall": 0.45454545454545453,
+        "f1-score": 0.5769230769230769,
+        "support": 33.0
+    },
+    "sunflower": {
+        "precision": 0.8321678321678322,
+        "recall": 0.8880597014925373,
+        "f1-score": 0.8592057761732852,
+        "support": 134.0
+    },
+    "lilac hibiscus": {
+        "precision": 0.8461538461538461,
+        "recall": 1.0,
+        "f1-score": 0.9166666666666666,
+        "support": 11.0
+    },
+    "bishop of llandaff": {
+        "precision": 0.8888888888888888,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.9142857142857143,
+        "support": 17.0
+    },
+    "gaura": {
+        "precision": 1.0,
+        "recall": 0.7692307692307693,
+        "f1-score": 0.8695652173913043,
+        "support": 26.0
+    },
+    "geranium": {
+        "precision": 0.8947368421052632,
+        "recall": 0.9444444444444444,
+        "f1-score": 0.918918918918919,
+        "support": 18.0
+    },
+    "orange dahlia": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+    },
+    "pink-yellow dahlia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 17.0
+    },
+    "cautleya spicata": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+    },
+    "japanese anemone": {
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1-score": 0.5555555555555556,
+        "support": 8.0
+    },
+    "black-eyed susan": {
+        "precision": 0.8846153846153846,
+        "recall": 0.8518518518518519,
+        "f1-score": 0.8679245283018868,
+        "support": 27.0
+    },
+    "silverbush": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+    },
+    "californian poppy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+    },
+    "osteospermum": {
+        "precision": 0.8181818181818182,
+        "recall": 1.0,
+        "f1-score": 0.9,
+        "support": 9.0
+    },
+    "spring crocus": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1-score": 0.6,
+        "support": 6.0
+    },
+    "iris": {
+        "precision": 0.8854625550660793,
+        "recall": 0.881578947368421,
+        "f1-score": 0.8835164835164835,
+        "support": 228.0
+    },
+    "windflower": {
+        "precision": 0.6428571428571429,
+        "recall": 0.7105263157894737,
+        "f1-score": 0.675,
+        "support": 76.0
+    },
+    "tree poppy": {
+        "precision": 1.0,
+        "recall": 0.8148148148148148,
+        "f1-score": 0.8979591836734694,
+        "support": 27.0
+    },
+    "gazania": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 30.0
+    },
+    "azalea": {
+        "precision": 0.8181818181818182,
+        "recall": 0.675,
+        "f1-score": 0.7397260273972602,
+        "support": 40.0
+    },
+    "water lily": {
+        "precision": 0.9019607843137255,
+        "recall": 0.9387755102040817,
+        "f1-score": 0.92,
+        "support": 49.0
+    },
+    "rose": {
+        "precision": 0.6473988439306358,
+        "recall": 0.835820895522388,
+        "f1-score": 0.7296416938110749,
+        "support": 134.0
+    },
+    "thorn apple": {
+        "precision": 0.7837837837837838,
+        "recall": 0.8055555555555556,
+        "f1-score": 0.7945205479452054,
+        "support": 36.0
+    },
+    "morning glory": {
+        "precision": 0.8536585365853658,
+        "recall": 0.7865168539325843,
+        "f1-score": 0.8187134502923976,
+        "support": 89.0
+    },
+    "passion flower": {
+        "precision": 0.9722222222222222,
+        "recall": 1.0,
+        "f1-score": 0.9859154929577465,
+        "support": 35.0
+    },
+    "lotus": {
+        "precision": 0.8285714285714286,
+        "recall": 0.7073170731707317,
+        "f1-score": 0.7631578947368421,
+        "support": 41.0
+    },
+    "toad lily": {
+        "precision": 0.88,
+        "recall": 0.88,
+        "f1-score": 0.88,
+        "support": 25.0
+    },
+    "anthurium": {
+        "precision": 0.7,
+        "recall": 0.8235294117647058,
+        "f1-score": 0.7567567567567568,
+        "support": 34.0
+    },
+    "frangipani": {
+        "precision": 0.8541666666666666,
+        "recall": 0.9111111111111111,
+        "f1-score": 0.8817204301075269,
+        "support": 45.0
+    },
+    "clematis": {
+        "precision": 0.8333333333333334,
+        "recall": 0.5172413793103449,
+        "f1-score": 0.6382978723404256,
+        "support": 29.0
+    },
+    "hibiscus": {
+        "precision": 0.7666666666666667,
+        "recall": 0.5897435897435898,
+        "f1-score": 0.6666666666666666,
+        "support": 39.0
+    },
+    "columbine": {
+        "precision": 0.782608695652174,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.6428571428571429,
+        "support": 33.0
+    },
+    "desert-rose": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.875,
+        "support": 9.0
+    },
+    "tree mallow": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.875,
+        "support": 9.0
+    },
+    "magnolia": {
+        "precision": 0.6875,
+        "recall": 0.6285714285714286,
+        "f1-score": 0.6567164179104478,
+        "support": 35.0
+    },
+    "cyclamen": {
+        "precision": 0.7906976744186046,
+        "recall": 0.7906976744186046,
+        "f1-score": 0.7906976744186046,
+        "support": 43.0
+    },
+    "watercress": {
+        "precision": 0.9,
+        "recall": 0.9642857142857143,
+        "f1-score": 0.9310344827586207,
+        "support": 28.0
+    },
+    "canna lily": {
+        "precision": 0.7,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.6086956521739131,
+        "support": 13.0
+    },
+    "hippeastrum": {
+        "precision": 0.7428571428571429,
+        "recall": 0.8387096774193549,
+        "f1-score": 0.7878787878787878,
+        "support": 31.0
+    },
+    "bee balm": {
+        "precision": 0.9583333333333334,
+        "recall": 0.71875,
+        "f1-score": 0.8214285714285714,
+        "support": 32.0
+    },
+    "pink quill": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+    },
+    "foxglove": {
+        "precision": 0.972972972972973,
+        "recall": 0.8780487804878049,
+        "f1-score": 0.9230769230769231,
+        "support": 41.0
+    },
+    "bougainvillea": {
+        "precision": 0.8285714285714286,
+        "recall": 0.7631578947368421,
+        "f1-score": 0.7945205479452054,
+        "support": 38.0
+    },
+    "camellia": {
+        "precision": 0.8518518518518519,
+        "recall": 0.6216216216216216,
+        "f1-score": 0.71875,
+        "support": 37.0
+    },
+    "mallow": {
+        "precision": 0.5454545454545454,
+        "recall": 0.6206896551724138,
+        "f1-score": 0.5806451612903226,
+        "support": 29.0
+    },
+    "mexican petunia": {
+        "precision": 0.8181818181818182,
+        "recall": 0.75,
+        "f1-score": 0.782608695652174,
+        "support": 12.0
+    },
+    "bromelia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+    },
+    "blanket flower": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+    },
+    "trumpet creeper": {
+        "precision": 0.8,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5714285714285714,
+        "support": 9.0
+    },
+    "blackberry lily": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+    },
+    "common tulip": {
+        "precision": 0.75,
+        "recall": 0.7631578947368421,
+        "f1-score": 0.7565217391304347,
+        "support": 114.0
+    },
+    "wild rose": {
+        "precision": 0.8685446009389671,
+        "recall": 0.8564814814814815,
+        "f1-score": 0.8624708624708625,
+        "support": 216.0
+    },
+    "accuracy": 0.8205818965517241,
+    "macro avg": {
+        "precision": 0.8394439473471839,
+        "recall": 0.7844522529257316,
+        "f1-score": 0.7998410378954051,
+        "support": 3712.0
+    },
+    "weighted avg": {
+        "precision": 0.825907384887927,
+        "recall": 0.8205818965517241,
+        "f1-score": 0.8182174032655316,
+        "support": 3712.0
+    }
+}

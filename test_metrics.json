@@ -1,0 +1,17 @@
+{
+    "model": "GoogLeNet",
+    "checkpoint": "D:\\deep project\\googlenet_results_full_dataset\\checkpoints\\stage2_SGD_headLR_0.001\\model_best.pt",
+    "experiment": "stage2_SGD_headLR_0.001",
+    "best_checkpoint_epoch": 20,
+    "best_validation_accuracy": 0.825626959247649,
+    "test_images": 3712,
+    "number_of_classes": 104,
+    "test_accuracy": 0.8205818965517241,
+    "top5_accuracy": 0.9515086206896551,
+    "macro_precision": 0.8394439473471839,
+    "macro_recall": 0.7844522529257316,
+    "macro_f1_score": 0.7998410378954051,
+    "total_inference_time_seconds": 41.74310590000823,
+    "average_inference_time_per_image_seconds": 0.011245448787717735,
+    "test_set_used_for_model_selection": false
+}

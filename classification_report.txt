@@ -1,0 +1,110 @@
+                           precision    recall  f1-score   support
+
+            pink primrose       0.83      0.87      0.85        79
+hard-leaved pocket orchid       1.00      1.00      1.00         7
+         canterbury bells       1.00      0.17      0.29         6
+                sweet pea       1.00      0.17      0.29         6
+            wild geranium       0.84      0.90      0.87       205
+               tiger lily       0.65      0.80      0.71        25
+              moon orchid       1.00      0.80      0.89         5
+         bird of paradise       0.91      0.94      0.92        31
+                monkshood       0.77      0.80      0.78        25
+            globe thistle       0.88      0.96      0.92        24
+               snapdragon       0.86      0.75      0.80        40
+              colt's foot       0.85      0.85      0.85        13
+              king protea       0.83      0.89      0.86        27
+            spear thistle       0.83      0.90      0.86        77
+              yellow iris       0.86      0.92      0.89        66
+             globe-flower       0.75      0.50      0.60         6
+        purple coneflower       0.75      0.94      0.83        16
+            peruvian lily       0.73      0.79      0.76        14
+           balloon flower       0.76      0.62      0.68        26
+    giant white arum lily       0.89      1.00      0.94         8
+                fire lily       1.00      0.83      0.91         6
+        pincushion flower       0.77      0.71      0.74        28
+               fritillary       0.80      0.86      0.83        14
+               red ginger       1.00      0.83      0.91         6
+           grape hyacinth       0.92      0.92      0.92        24
+               corn poppy       0.80      0.67      0.73        24
+ prince of wales feathers       1.00      1.00      1.00         6
+         stemless gentian       0.88      0.70      0.78        10
+                artichoke       0.81      0.88      0.85        34
+            sweet william       0.72      0.72      0.72        32
+                carnation       0.78      0.58      0.67        31
+             garden phlox       0.57      0.57      0.57         7
+         love in the mist       1.00      0.71      0.83         7
+                   cosmos       1.00      0.67      0.80         6
+         alpine sea holly       1.00      0.80      0.89         5
+     ruby-lipped cattleya       1.00      0.73      0.84        11
+              cape flower       0.77      1.00      0.87        17
+         great masterwort       0.88      0.88      0.88         8
+               siam tulip       0.20      0.20      0.20         5
+              lenten rose       0.78      0.67      0.72        21
+          barberton daisy       0.81      0.94      0.87        18
+                 daffodil       0.78      0.75      0.76        28
+               sword lily       0.64      0.50      0.56        18
+               poinsettia       0.80      0.75      0.77        32
+         bolero deep blue       0.75      0.60      0.67         5
+               wallflower       0.72      0.86      0.78        50
+                 marigold       0.90      0.76      0.82        37
+                buttercup       0.81      0.83      0.82        76
+                    daisy       0.85      0.93      0.89       123
+         common dandelion       0.90      0.91      0.91       164
+                  petunia       0.70      0.83      0.76        58
+               wild pansy       0.71      0.80      0.75        30
+                  primula       0.79      0.45      0.58        33
+                sunflower       0.83      0.89      0.86       134
+           lilac hibiscus       0.85      1.00      0.92        11
+       bishop of llandaff       0.89      0.94      0.91        17
+                    gaura       1.00      0.77      0.87        26
+                 geranium       0.89      0.94      0.92        18
+            orange dahlia       0.83      1.00      0.91        10
+       pink-yellow dahlia       1.00      1.00      1.00        17
+         cautleya spicata       1.00      1.00      1.00         8
+         japanese anemone       0.50      0.62      0.56         8
+         black-eyed susan       0.88      0.85      0.87        27
+               silverbush       1.00      1.00      1.00         8
+        californian poppy       1.00      1.00      1.00        16
+             osteospermum       0.82      1.00      0.90         9
+            spring crocus       0.75      0.50      0.60         6
+                     iris       0.89      0.88      0.88       228
+               windflower       0.64      0.71      0.68        76
+               tree poppy       1.00      0.81      0.90        27
+                  gazania       0.89      0.80      0.84        30
+                   azalea       0.82      0.68      0.74        40
+               water lily       0.90      0.94      0.92        49
+                     rose       0.65      0.84      0.73       134
+              thorn apple       0.78      0.81      0.79        36
+            morning glory       0.85      0.79      0.82        89
+           passion flower       0.97      1.00      0.99        35
+                    lotus       0.83      0.71      0.76        41
+                toad lily       0.88      0.88      0.88        25
+                anthurium       0.70      0.82      0.76        34
+               frangipani       0.85      0.91      0.88        45
+                 clematis       0.83      0.52      0.64        29
+                 hibiscus       0.77      0.59      0.67        39
+                columbine       0.78      0.55      0.64        33
+              desert-rose       1.00      0.78      0.88         9
+              tree mallow       1.00      0.78      0.88         9
+                 magnolia       0.69      0.63      0.66        35
+                 cyclamen       0.79      0.79      0.79        43
+               watercress       0.90      0.96      0.93        28
+               canna lily       0.70      0.54      0.61        13
+              hippeastrum       0.74      0.84      0.79        31
+                 bee balm       0.96      0.72      0.82        32
+               pink quill       1.00      0.86      0.92         7
+                 foxglove       0.97      0.88      0.92        41
+            bougainvillea       0.83      0.76      0.79        38
+                 camellia       0.85      0.62      0.72        37
+                   mallow       0.55      0.62      0.58        29
+          mexican petunia       0.82      0.75      0.78        12
+                 bromelia       1.00      1.00      1.00        10
+           blanket flower       1.00      0.86      0.92         7
+          trumpet creeper       0.80      0.44      0.57         9
+          blackberry lily       1.00      1.00      1.00         7
+             common tulip       0.75      0.76      0.76       114
+                wild rose       0.87      0.86      0.86       216
+
+                 accuracy                           0.82      3712
+                macro avg       0.84      0.78      0.80      3712
+             weighted avg       0.83      0.82      0.82      3712
